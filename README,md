@@ -1,0 +1,74 @@
+User Management System (Java Web App)
+A modern, responsive User Management application built using Java Servlets, JSP, and Oracle Database. This system allows users to register, log in, view their profiles, and update their personal details.
+
+🚀 Features
+User Registration: 6-field registration form with a clean grid layout.
+
+Secure Login: Credential verification using DAO patterns.
+
+Profile Management: Dynamic profile viewing with an avatar and masked passwords.
+
+Update Profile: Edit personal details with real-time database updates.
+
+Responsive UI: Styled with CSS3 featuring a purple-indigo gradient theme.
+
+Security: Session-style handling using ServletContext and UserBean.
+
+🛠️ Technologies Used
+Backend: Java Servlets (Jakarta EE)
+
+Frontend: JSP, HTML5, CSS3
+
+Database: Oracle Database (via JDBC)
+
+Server: Apache Tomcat 11.0.x
+
+Tools: Eclipse IDE, Git
+
+📂 Project Structure
+Plaintext
+
+App8/
+├── src/main/java/com/pack1/
+│   ├── DBConnect.java           # JDBC Connection logic
+│   ├── UserBean.java            # User data model
+│   ├── UserLoginDAO.java        # Login database operations
+│   ├── UserRegisterDAO.java     # Registration database operations
+│   └── ...Servlets.java         # Controller logic
+└── src/main/webapp/
+    ├── INDEX.html               # Main Login page
+    ├── RegisterForm.jsp         # 6-field registration form
+    ├── Home.jsp                 # User dashboard
+    ├── ViewProfile.jsp          # Profile display page
+    └── css/style.css            # Global styling
+⚙️ Setup and Installation
+1. Database Configuration
+Create a table in your Oracle Database:
+
+SQL
+
+CREATE TABLE UserReg8 (
+    UNAME VARCHAR2(20) PRIMARY KEY,
+    UPWD VARCHAR2(20),
+    FNAME VARCHAR2(20),
+    LNAME VARCHAR2(20),
+    MAIL VARCHAR2(40),
+    PHNO NUMBER(10)
+);
+Update your DBInfo.java with your local database URL, username, and password.
+
+2. Eclipse Setup
+Clone this repository: git clone <your-repo-url>
+
+Open Eclipse and go to File > Import > General > Existing Projects into Workspace.
+
+Add Apache Tomcat 11 to your Target Runtime.
+
+Add the ojdbc8.jar driver to src/main/webapp/WEB-INF/lib.
+
+3. Run
+Right-click on the project.
+
+Select Run As > Run on Server.
+
+Access the app at http://localhost:8080/App8/INDEX.html.
