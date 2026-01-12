@@ -1,0 +1,91 @@
+/* Core Styling */
+* { 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    box-sizing: border-box; 
+}
+
+body { 
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); 
+    margin: 0; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    min-height: 100vh; 
+}
+
+/* Card Container */
+.card { 
+    background: white; 
+    padding: 2rem; 
+    border-radius: 10px; 
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2); 
+    width: 100%; 
+    max-width: 450px; 
+    text-align: center; 
+}
+
+/* Form Elements */
+h2 { color: #333; margin-bottom: 1.5rem; }
+
+label {
+    display: block;
+    text-align: left;
+    font-weight: 600;
+    margin-top: 10px;
+    color: #555;
+}
+
+input[type="text"], input[type="password"], input[type="email"], input[type="number"] {
+    width: 100%; 
+    padding: 12px; 
+    margin: 8px 0; 
+    border: 1px solid #ddd; 
+    border-radius: 5px;
+    outline: none;
+}
+
+input:focus { border-color: #007bff; }
+
+/* Buttons */
+input[type="submit"], .btn {
+    width: 100%; 
+    padding: 12px; 
+    margin-top: 15px;
+    border: none; 
+    border-radius: 5px; 
+    cursor: pointer;
+    background: #007bff; 
+    color: white; 
+    font-weight: bold; 
+    transition: 0.3s; 
+    text-decoration: none; 
+    display: inline-block;
+}
+
+input[type="submit"]:hover, .btn:hover { background: #0056b3; }
+
+/* Grid Layout for Registration */
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+.full-width { grid-column: span 2; }
+
+/* Profile Avatar Style */
+.avatar-circle {
+    width: 80px;
+    height: 80px;
+    background: #007bff;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    margin: 0 auto 15px;
+}
+
+/* Status Messages */
+.success-msg { color: #28a745; background: #d4edda; padding: 10px; border-radius: 5px; margin-bottom: 10px; }
+.error-msg { color: #dc3545; background: #f8d7da; padding: 10px; border-radius: 5px; margin-bottom: 10px; }

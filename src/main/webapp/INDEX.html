@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | My App</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h2>Welcome Back</h2>
+        <p style="color: #777; margin-bottom: 20px;">Please login to your account</p>
+
+        <form action="login" method="post">
+            <div style="text-align: left;">
+                <label style="display: block; font-weight: 600; margin-bottom: 5px;">Username</label>
+                <input type="text" name="uname" placeholder="Enter username" required 
+                       style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 6px; margin-bottom: 15px;">
+                
+                <label style="display: block; font-weight: 600; margin-bottom: 5px;">Password</label>
+                <input type="password" name="upwd" placeholder="••••••••" required 
+                       style="width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 6px; margin-bottom: 20px;">
+            </div>
+            
+            <input type="submit" value="Login" class="btn">
+        </form>
+
+        <div style="margin-top: 20px; font-size: 0.9rem;">
+            <span style="color: #666;">New User?</span> 
+            <a href="register.html" style="color: #4f46e5; text-decoration: none; font-weight: 600;">Create Account</a>
+        </div>
+    </div>
+
+</body>
+</html>

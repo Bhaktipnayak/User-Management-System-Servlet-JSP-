@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account | My App</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+        .card {
+            max-width: 500px; /* Wider card to fit the grid */
+        }
+        .grid-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr; /* Two columns */
+            gap: 15px;
+            text-align: left;
+        }
+        .full-width {
+            grid-column: span 2;
+        }
+        label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 5px;
+            color: #444;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h2>Create Account</h2>
+        <p style="color: #777; margin-bottom: 20px;">Join us today! It only takes a minute.</p>
+
+        <form action="reg" method="post">
+            <div class="grid-container">
+                <div class="full-width">
+                    <label>Username</label>
+                    <input type="text" name="uname" placeholder="john_doe" required>
+                </div>
+                
+                <div class="full-width">
+                    <label>Password</label>
+                    <input type="password" name="upwd" placeholder="••••••••" required>
+                </div>
+
+                <div>
+                    <label>First Name</label>
+                    <input type="text" name="ufname" placeholder="John" required>
+                </div>
+
+                <div>
+                    <label>Last Name</label>
+                    <input type="text" name="ulname" placeholder="Doe" required>
+                </div>
+
+                <div class="full-width">
+                    <label>Email Address</label>
+                    <input type="email" name="umail" placeholder="john@example.com" required>
+                </div>
+
+                <div class="full-width">
+                    <label>Phone Number</label>
+                    <input type="text" name="uphone" placeholder="9876543210" required>
+                </div>
+            </div>
+            
+            <input type="submit" value="Register Now" class="btn" style="margin-top: 10px;">
+        </form>
+
+        <div style="margin-top: 20px; font-size: 0.9rem;">
+            <span style="color: #666;">Already have an account?</span> 
+            <a href="INDEX.html" style="color: #4f46e5; text-decoration: none; font-weight: 600;">Login here</a>
+        </div>
+    </div>
+
+</body>
+</html>
